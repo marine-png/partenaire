@@ -42,7 +42,7 @@ HEADERS = {
 }
 
 # Codes à ignorer totalement
-SKIP_CODES = {"FSNL", "OBI"}
+SKIP_CODES = {"FSNL", "OBI", "ISB"}  # ISB en pause (10/12/2026) : Open Immobilier refait son site, données plus à jour
 
 # Redirect vers homepage = vendu
 HOMEPAGE_REDIRECT_CODES = {"AC", "DA", "AD", "AUDR", "ABF", "BFS"}

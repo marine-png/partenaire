@@ -12,7 +12,7 @@ permissions:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
 
     steps:
       - name: Checkout
@@ -34,7 +34,20 @@ jobs:
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
           RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
           RECIPIENT_NAME: ${{ secrets.RECIPIENT_NAME }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          APIMO_PROVIDER_ID: ${{ secrets.APIMO_PROVIDER_ID }}
+          APIMO_TOKEN: ${{ secrets.APIMO_TOKEN }}
+          APIMO_AGENCY_ID: ${{ secrets.APIMO_AGENCY_ID }}
         run: python monitor.py
+
+      # Etat du contrôle Apimo (empreintes DPE, biens déjà ajoutés à l'onglet DPE)
+      - name: Save Apimo check state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state/apimo_check.json
+          git diff --cached --quiet || (git commit -m "chore: apimo check state [skip ci]" && git push)
 
       # GitHub disables scheduled workflows after 60 days without a commit.
       # Commit once a month (only if the repo has been quiet for 30+ days).

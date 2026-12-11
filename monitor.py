@@ -377,13 +377,22 @@ def main() -> None:
             all_changes[site["name"]] = reported
 
     log.info(f"=== Price recheck budget left: {price_recheck_budget[0]}/{config.PRICE_RECHECK_LIMIT} ===")
-    if all_changes:
+
+    # Contrôle Apimo ↔ partenaires (prix affiché, honoraires, DPE + onglet DPE) — ajouté 11/12/2026
+    try:
+        import apimo_check
+        extra = apimo_check.run()
+    except Exception as e:
+        log.error(f"Apimo check failed: {e}")
+        extra = f"⚠ CONTROLE APIMO ↔ PARTNERS niet uitgevoerd: {e}"
+
+    if all_changes or extra:
         total = sum(
             len(c["new"]) + len(c["removed"]) + len(c["price_changed"]) + len(c["sold"]) + len(c["alerts"])
             for c in all_changes.values()
         )
         log.info(f"=== {total} items to report across {len(all_changes)} sites — sending email ===")
-        send_email(all_changes)
+        send_email(all_changes, extra)
     else:
         log.info("=== Nothing to report — no email sent ===")
 

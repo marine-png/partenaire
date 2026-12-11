@@ -25,7 +25,7 @@ def format_price(price: int | None) -> str:
     return f"{price:,.0f} €".replace(",", ".")
 
 
-def build_body(all_changes: dict[str, dict]) -> str:
+def build_body(all_changes: dict[str, dict], extra: str = "") -> str:
     today = datetime.now().strftime("%d/%m/%Y")
     lines = [
         f"Goedemorgen {config.RECIPIENT_NAME},",
@@ -98,6 +98,9 @@ def build_body(all_changes: dict[str, dict]) -> str:
 
         lines.append("")
 
+    if extra:
+        lines += [extra, ""]
+
     lines += [
         "─" * 50,
         "",
@@ -107,11 +110,11 @@ def build_body(all_changes: dict[str, dict]) -> str:
     return "\n".join(lines)
 
 
-def send_email(all_changes: dict[str, dict]) -> None:
-    if not all_changes:
+def send_email(all_changes: dict[str, dict], extra: str = "") -> None:
+    if not all_changes and not extra:
         return
 
-    body = build_body(all_changes)
+    body = build_body(all_changes, extra)
 
     total_changes = sum(
         len(c["new"]) + len(c["removed"]) + len(c["price_changed"]) + len(c.get("sold", []))

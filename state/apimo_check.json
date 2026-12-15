@@ -13,8 +13,8 @@
    "txt": "geen DPE"
   },
   "87438022": {
-   "fp": "e1834343b39f",
-   "txt": "geen DPE"
+   "fp": "7236d26a0b6c",
+   "txt": "in behandeling"
   },
   "86843913": {
    "fp": "47be6d47c98b",
@@ -45,8 +45,8 @@
    "txt": "oud DPE-model"
   },
   "87513805": {
-   "fp": "47be6d47c98b",
-   "txt": "oud DPE-model"
+   "fp": "e1834343b39f",
+   "txt": "geen DPE"
   },
   "87335841": {
    "fp": "e1834343b39f",
@@ -173,8 +173,8 @@
    "txt": "DPE C 161 / GES ?"
   },
   "87560693": {
-   "fp": "ff3c6b8bf99c",
-   "txt": "DPE F 992 / GES ?"
+   "fp": "2cd75093398b",
+   "txt": "DPE F 992 / GES C"
   },
   "87560926": {
    "fp": "7236d26a0b6c",
@@ -391,8 +391,8 @@
    "txt": "in behandeling"
   },
   "87599820": {
-   "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": \"NA\", \"ges_value\": null, \"status\": \"NA\"}",
-   "txt": "niet van toepassing"
+   "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": \"EC\", \"ges_value\": null, \"status\": \"EC\"}",
+   "txt": "in behandeling"
   },
   "87668716": {
    "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": \"EC\", \"ges_value\": null, \"status\": \"EC\"}",
@@ -469,5 +469,5 @@
   "87576605",
   "87576611"
  ],
- "last_run": "2026-12-12"
+ "last_run": "2026-12-15"
 }

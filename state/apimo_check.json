@@ -165,8 +165,8 @@
    "txt": "DPE-afbeelding"
   },
   "87560476": {
-   "fp": "7236d26a0b6c",
-   "txt": "in behandeling"
+   "fp": "478aa8e7cc85",
+   "txt": "niet van toepassing"
   },
   "87560571": {
    "fp": "118b1b643f47",
@@ -189,12 +189,12 @@
    "txt": "geen DPE"
   },
   "87599820": {
-   "fp": "7236d26a0b6c",
-   "txt": "in behandeling"
+   "fp": "1953c573c113",
+   "txt": "DPE C 151 / GES A"
   },
   "87668716": {
-   "fp": "7236d26a0b6c",
-   "txt": "in behandeling"
+   "fp": "3c11be90f95f",
+   "txt": "DPE F 330 / GES F"
   },
   "87668756": {
    "fp": "738d490b6ff1",
@@ -203,6 +203,10 @@
   "87724117": {
    "fp": "7236d26a0b6c",
    "txt": "in behandeling"
+  },
+  "87724124": {
+   "fp": "47be6d47c98b",
+   "txt": "oud DPE-model"
   }
  },
  "apimo_fp": {
@@ -409,6 +413,10 @@
   "87724117": {
    "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": \"EC\", \"ges_value\": null, \"status\": \"EC\"}",
    "txt": "in behandeling"
+  },
+  "87724124": {
+   "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": null, \"ges_value\": null, \"status\": \"aucun\"}",
+   "txt": "geen DPE"
   }
  },
  "dpe_tab_seen": [

@@ -1,16 +1,16 @@
 {
  "partner_fp": {
   "87170629": {
-   "fp": "b98f80a40003",
-   "txt": "DPE E 316 / GES ?"
+   "fp": "9aee6f4f3d02",
+   "txt": "DPE E 316 / GES B"
   },
   "87337837": {
-   "fp": "7236d26a0b6c",
-   "txt": "in behandeling"
+   "fp": "d42135b92519",
+   "txt": "DPE E 259 / GES E"
   },
   "87336363": {
-   "fp": "e1834343b39f",
-   "txt": "geen DPE"
+   "fp": "536644f0b396",
+   "txt": "DPE D 192 / GES D"
   },
   "87438022": {
    "fp": "7236d26a0b6c",
@@ -169,8 +169,8 @@
    "txt": "in behandeling"
   },
   "87560571": {
-   "fp": "e8c048a0bf1c",
-   "txt": "DPE C 161 / GES ?"
+   "fp": "118b1b643f47",
+   "txt": "DPE C 161 / GES A"
   },
   "87560693": {
    "fp": "2cd75093398b",
@@ -197,8 +197,12 @@
    "txt": "in behandeling"
   },
   "87668756": {
-   "fp": "b500c717e8c8",
-   "txt": "DPE ? / GES E"
+   "fp": "738d490b6ff1",
+   "txt": "DPE E 260 / GES E"
+  },
+  "87724117": {
+   "fp": "7236d26a0b6c",
+   "txt": "in behandeling"
   }
  },
  "apimo_fp": {
@@ -215,8 +219,8 @@
    "txt": "in behandeling"
   },
   "87438022": {
-   "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": null, \"ges_value\": null, \"status\": \"aucun\"}",
-   "txt": "geen DPE"
+   "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": \"EC\", \"ges_value\": null, \"status\": \"EC\"}",
+   "txt": "in behandeling"
   },
   "86843913": {
    "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": null, \"ges_value\": null, \"status\": \"EC\"}",
@@ -401,6 +405,10 @@
   "87668756": {
    "fp": "{\"dpe_class\": \"A\", \"dpe_value\": \"50\", \"ges_class\": null, \"ges_status\": null, \"ges_value\": null, \"status\": \"valeurs\"}",
    "txt": "DPE A 50 / GES ?"
+  },
+  "87724117": {
+   "fp": "{\"dpe_class\": null, \"dpe_value\": null, \"ges_class\": null, \"ges_status\": \"EC\", \"ges_value\": null, \"status\": \"EC\"}",
+   "txt": "in behandeling"
   }
  },
  "dpe_tab_seen": [
@@ -459,7 +467,9 @@
   "87495500",
   "87336055",
   "86793760",
-  "86730454"
+  "86730454",
+  "87724117",
+  "87724124"
  ],
  "baseline_not_in_tab": [
   "86218703",
@@ -469,5 +479,5 @@
   "87576605",
   "87576611"
  ],
- "last_run": "2026-12-15"
+ "last_run": "2026-12-16"
 }

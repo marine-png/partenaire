@@ -13,8 +13,8 @@ SMTP_PASSWORD = os.environ["SMTP_PASSWORD"]
 
 # Comma-separated list of recipient emails
 # "or": a workflow passing a missing secret sets the variable to "" — fall back to the default
-RECIPIENT_EMAILS = os.environ.get("RECIPIENT_EMAILS") or "contact@sauterenfrance.com,info@ln-ts.nl"
-RECIPIENT_NAME = os.environ.get("RECIPIENT_NAME") or "Marine en Anita"
+RECIPIENT_EMAILS = os.environ.get("RECIPIENT_EMAILS") or "contact@sauterenfrance.com"
+RECIPIENT_NAME = os.environ.get("RECIPIENT_NAME") or "Marine"
 SENDER_NAME = "MarineAI"
 
 # Max individual listing pages to fetch per run for price re-checks

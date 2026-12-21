@@ -141,8 +141,8 @@
    "txt": "DPE ? / GES E"
   },
   "87495500": {
-   "fp": "7236d26a0b6c",
-   "txt": "in behandeling"
+   "fp": "3d301cdf1942",
+   "txt": "DPE C 158 / GES C"
   },
   "87102961": {
    "fp": "7236d26a0b6c",
@@ -161,8 +161,8 @@
    "txt": "in behandeling"
   },
   "86730454": {
-   "fp": "902ea91ad5be",
-   "txt": "DPE-afbeelding"
+   "fp": "e1834343b39f",
+   "txt": "geen DPE"
   },
   "87560476": {
    "fp": "478aa8e7cc85",
@@ -487,5 +487,5 @@
   "87576605",
   "87576611"
  ],
- "last_run": "2026-12-18"
+ "last_run": "2026-12-21"
 }

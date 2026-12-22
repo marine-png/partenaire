@@ -103,13 +103,6 @@ SITES = [
         "resync_until": "2026-11-10",  # switch from sitemap: old sold listings synced silently
     },
     {
-        "name": "AMI09",
-        "type": "sitemap",
-        "sitemap_url": "https://www.ami09.com/product-sitemap.xml",
-        "listing_pattern": r"ami09\.com/produit/\d+",
-        "base_url": "https://www.ami09.com",
-    },
-    {
         "name": "Gélas Immobilier",
         # Sitemap keeps sold listings → read the "for sale" search results instead
         "type": "apimo_site",

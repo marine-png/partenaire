@@ -33,7 +33,7 @@ log = logging.getLogger(__name__)
 
 SPREADSHEET_ID = "1D2x7g1plrlHN0sYivNp33g0oKcK_NnheZaWi47sr5D4"
 STATE_FILE = Path(__file__).parent / "state" / "apimo_check.json"
-SKIP_CODES = {"FSNL", "OBI", "ISB", "HSB"}       # ISB en pause (site refait), OBI Cloudflare, HSB/FSNL hors périmètre
+SKIP_CODES = {"FSNL", "OBI", "ISB", "HSB", "CPA"}       # ISB en pause (site refait), OBI Cloudflare, HSB/FSNL hors périmètre
 SKIP_DOMAINS = {"www.bo-immobilier.eu", "openimmobilier.io", "www.hsbimmobilier.fr", "www.green-acres.fr"}
 NO_FEE_MENTION = {"www.chateauxetpatrimoine.com", "www.immobilier-lot-garonne.com"}  # n'affichent jamais la charge
 ACTIVE = {"En cours", "En attente", "Sous-compromis"}

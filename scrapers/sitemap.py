@@ -12,7 +12,7 @@ def scrape(site: dict) -> list[Listing]:
     sitemap_url = site["sitemap_url"]
     pattern = site.get("listing_pattern", "")
 
-    r = fetch(sitemap_url)
+    r = fetch(sitemap_url, timeout=120)
     if not r:
         log.error(f"Could not fetch sitemap: {sitemap_url}")
         return []
